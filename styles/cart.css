@@ -1,0 +1,136 @@
+
+/* CSS Variables for Themes */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #121212;
+    --navbar-bg: #1f1f1f;
+    --footer-bg: #222;
+    --footer-text: #ffffff;
+    --footer-link: #ff6600;
+}
+/* Dark Mode Variables */
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --navbar-bg: #1f1f1f;
+    --footer-bg: #1f1f1f;
+    --footer-text: #ffffff;
+    --footer-link: #ff6600;
+}
+/* General Styles */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    transition: background 0.3s, color 0.3s;
+    height: 1500px;
+}
+.container {
+    flex: 1;
+    padding-top: 25px; /* To avoid navbar overlap */
+}
+/* navbar */
+.navbar {
+    transition: background 0.3s;
+}
+.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+/* Toggle Button */
+#darkModeToggle {
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    font-size: 16px;
+}
+.dark-mode #darkModeToggle {
+    background: #ffffff;
+    color: #121212;
+}
+#darkModeToggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+/* Footer Styles */
+.footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: auto;
+}
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+.footer-left, .footer-center, .footer-right {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px 0;
+}
+.footer h2 {
+    margin-bottom: 10px;
+}
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+.footer-links li {
+    margin: 8px 0;
+}
+.footer-links a {
+    color: var(--footer-link);
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 16px;
+}
+.footer-links a i {
+    margin-right: 8px;
+}
+.footer-links a:hover {
+    color: var(--footer-text);
+    text-decoration: underline;
+}
+.social-icons a {
+    color: var(--footer-text);
+    font-size: 20px;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+.social-icons a:hover {
+    color: var(--footer-link);
+}
+/* Back to Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--footer-link);
+    color: var(--footer-text);
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    display: none;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+}
+#backToTop:hover {
+    background: #e55a00;
+}
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}

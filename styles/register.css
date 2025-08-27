@@ -1,0 +1,40 @@
+body {
+  background-color: #f8f9fa;
+}
+.toggle-mode {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+.error-message {
+  font-size: 0.875rem;
+}
+.strength-bar {
+  height: 5px;
+  background: #ddd;
+  margin-top: 5px;
+  width: 100%;
+}
+#strengthMeter {
+  height: 5px;
+  width: 0;
+  background: red;
+  transition: width 0.3s;
+}
+.card {
+  transition: opacity 0.5s ease-in-out;
+}
+.hidden {
+  opacity: 0;
+  display: none;
+}
+.visible {
+  opacity: 1;
+  display: block;
+}
+.confirmation-message {
+  margin-top: 10px;
+  text-align: center;
+  color: green;
+}
